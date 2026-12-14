@@ -2,6 +2,8 @@
 
 This repository encompasses a capacity expansion model that identifies the worst-case regional "Dunkelflaute" events — prolonged periods of low wind and solar availability — and incorporates them into the optimization process. Furthermore the deterministic counterpart is provided, which indentifies hte optimal generation capacity mix based on an average weather year.
 
+The published Paper can be found here: https://www.sciencedirect.com/science/article/pii/S0306261926003235 
+
 ## Model, Code, Solver and Data
 The optimization problem is formulated with GAMS. Gurobi version 11.0 (Barrier algorithm) is used to solve the optimization problem. 
 The data for both models are stored in a excle file:
@@ -26,4 +28,4 @@ The uncertainty buget must be adjusted mannualy within the GAMS code - section: 
 
 ## Map of the Base System  
 ![](https://github.com/bernemax/ARO_EU/blob/main/Pictures%20and%20Maps/Benchmark%20System.png)
-
+ 
